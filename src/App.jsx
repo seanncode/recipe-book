@@ -1,11 +1,11 @@
+import { RouterProvider } from "react-router-dom";
+import { router } from "./routers";
 import "./App.css";
 
 function App() {
   return (
     <>
-      <div>
-        <h1 className="">Halo Dunia</h1>
-      </div>
+      <RouterProvider router={router} />
     </>
   );
 }
