@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 function Navbar() {
   return (
     <>
-      <nav className="w-full z-20 sticky bg-slate-200">
+      <nav className="w-full p-7 z-20 sticky backdrop-blur">
         <div className="flex justify-between p-4">
           <h3 className="font-bold text-xl text-slate-800">ResepKita</h3>
 

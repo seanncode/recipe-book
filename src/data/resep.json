@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Grilled Chicken Salad",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
+    "category": "Healthy",
+    "tags": ["Low Carb", "Protein", "Fresh"]
+  },
+  {
+    "id": 2,
+    "title": "Creamy Mushroom Pasta",
+    "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856",
+    "category": "Dinner",
+    "tags": ["Vegetarian", "Creamy", "Italian"]
+  },
+  {
+    "id": 3,
+    "title": "Chocolate Pancake",
+    "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7bb7445",
+    "category": "Dessert",
+    "tags": ["Sweet", "Breakfast", "Kids Favorite"]
+  },
+  {
+    "id": 4,
+    "title": "Avocado Toast",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8",
+    "category": "Breakfast",
+    "tags": ["Healthy", "Quick", "Vegan"]
+  },
+  {
+    "id": 5,
+    "title": "Spicy Beef Ramen",
+    "image": "https://images.unsplash.com/photo-1552611052-33e04de081de",
+    "category": "Dinner",
+    "tags": ["Spicy", "Noodle", "Asian"]
+  },
+  {
+    "id": 6,
+    "title": "Berry Smoothie Bowl",
+    "image": "https://images.unsplash.com/photo-1494390248081-4e521a5940db",
+    "category": "Breakfast",
+    "tags": ["Fruit", "Superfood", "Cold"]
+  },
+  {
+    "id": 7,
+    "title": "Garlic Butter Shrimp",
+    "image": "https://images.unsplash.com/photo-1559742811-822873691df8",
+    "category": "Seafood",
+    "tags": ["Quick", "Savory", "High Protein"]
+  },
+  {
+    "id": 8,
+    "title": "Classic Margherita Pizza",
+    "image": "https://images.unsplash.com/photo-1574129624553-76d701e2124a",
+    "category": "Dinner",
+    "tags": ["Cheese", "Baking", "Vegetarian"]
+  },
+  {
+    "id": 9,
+    "title": "Matcha Cheesecake",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad",
+    "category": "Dessert",
+    "tags": ["Green Tea", "Premium", "Japanese"]
+  },
+  {
+    "id": 10,
+    "title": "BBQ Beef Burger",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "category": "Fast Food",
+    "tags": ["Meat", "Grilled", "Filling"]
+  }
+]
